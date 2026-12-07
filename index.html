@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Callejón Escondido · Barrio Bellas Artes</title>
+<meta name="description" content="Explora restaurantes, cafeterías y bares escondidos en los callejones del barrio Bellas Artes, Santiago.">
+<meta name="theme-color" content="#4b1e19">
+<meta property="og:title" content="Callejón Escondido · Barrio Bellas Artes">
+<meta property="og:description" content="Explora restaurantes, cafeterías y bares escondidos en los callejones del barrio Bellas Artes, Santiago.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/nunito-sans-regular.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/fonts/aquavit-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css?v=20261203">
+<script src="js/config.js?v=20261203"></script>
+<script src="js/i18n.js?v=20261203"></script>
+<script defer src="js/main.js?v=20261203"></script>
+</head>
+<body class="home">
+<a class="skip-link" href="#contenido" data-i18n="nav.skip">Saltar al contenido</a>
+
+<div class="intro-veil" data-intro aria-hidden="true">
+  <img class="intro-veil__logo" src="assets/icons/logo-callejon-escondido.svg" alt="" width="316" height="130">
+  <span class="intro-veil__beam"></span>
+</div>
+
+<header class="site-header">
+  <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-menu" aria-label="Abrir menú" data-i18n-attr="aria-label:nav.menu" data-variant><svg class="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 7H19M5 12H19M5 17H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</header>
+
+<nav class="site-menu" id="site-menu" aria-labelledby="site-menu-title" hidden>
+  <div class="site-menu__panel">
+    <div class="site-menu__head">
+      <p class="site-menu__title" data-i18n="nav.menuTitle" id="site-menu-title">Sigue explorando</p>
+      <button type="button" class="btn-close" data-menu-close aria-label="Cerrar menú" data-i18n-attr="aria-label:nav.menuClose"><span aria-hidden="true">×</span></button>
+    </div>
+    <ul class="site-menu__list"><li><a class="menu-link" href="#mapa" data-variant data-menu-nav><span class="menu-link__text"><span class="menu-link__name"><span data-i18n="nav.map">Mapa</span></span></span><span class="chev chev--right" aria-hidden="true"></span></a></li></ul>
+    <p class="site-menu__sub" data-i18n="nav.alleys">Callejones</p>
+    <ul class="site-menu__list"><li><button type="button" class="menu-link" data-variant data-menu-nav data-dialog="preview-1"><span class="menu-link__text"><span class="menu-link__name"><span data-i18n="alley.ayacucho.name">Callejón Ayacucho</span></span><span class="menu-link__meta">Ayacucho 473, Santiago</span></span><span class="chev chev--right" aria-hidden="true"></span></button></li><li><button type="button" class="menu-link" data-variant data-menu-nav data-dialog="preview-2"><span class="menu-link__text"><span class="menu-link__name"><span data-i18n="alley.almirante-montt.name">Callejón Almirante Montt</span></span><span class="menu-link__meta">Almte. Montt 465, Santiago</span></span><span class="chev chev--right" aria-hidden="true"></span></button></li><li><button type="button" class="menu-link" data-variant data-menu-nav data-dialog="preview-3"><span class="menu-link__text"><span class="menu-link__name"><span data-i18n="alley.nueva-rosal.name">Callejón Nueva Rosal</span></span><span class="menu-link__meta">Nueva Rosal 346, Santiago</span></span><span class="chev chev--right" aria-hidden="true"></span></button></li><li><button type="button" class="menu-link" data-variant data-menu-nav data-dialog="preview-4"><span class="menu-link__text"><span class="menu-link__name"><span data-i18n="alley.kulczewski.name">Callejón Kulczewski</span></span><span class="menu-link__meta">Estados Unidos 202, Santiago</span></span><span class="chev chev--right" aria-hidden="true"></span></button></li></ul>
+    <p class="site-menu__sub" data-i18n="nav.places">Locales</p>
+    <ul class="site-menu__list"><li><a class="menu-link" href="lugares/espresshood.html" data-variant data-transition="in"><span class="menu-link__text"><span class="menu-link__name">EspressHood!</span><span class="menu-link__meta"><span data-i18n="alley.ayacucho.name">Callejón Ayacucho</span></span></span><span class="chev chev--right" aria-hidden="true"></span></a></li><li><a class="menu-link" href="lugares/jacaranda.html" data-variant data-transition="in"><span class="menu-link__text"><span class="menu-link__name">Bar Jacarandá</span><span class="menu-link__meta"><span data-i18n="alley.almirante-montt.name">Callejón Almirante Montt</span></span></span><span class="chev chev--right" aria-hidden="true"></span></a></li><li><a class="menu-link" href="lugares/bar-secreto.html" data-variant data-transition="in"><span class="menu-link__text"><span class="menu-link__name">Bar secreto</span><span class="menu-link__meta"><span data-i18n="alley.nueva-rosal.name">Callejón Nueva Rosal</span></span></span><span class="chev chev--right" aria-hidden="true"></span></a></li><li><a class="menu-link" href="lugares/sirenas.html" data-variant data-transition="in"><span class="menu-link__text"><span class="menu-link__name">Sirenas Bar</span><span class="menu-link__meta"><span data-i18n="alley.nueva-rosal.name">Callejón Nueva Rosal</span></span></span><span class="chev chev--right" aria-hidden="true"></span></a></li><li><a class="menu-link" href="lugares/cafe-escondido.html" data-variant data-transition="in"><span class="menu-link__text"><span class="menu-link__name">Café Escondido</span><span class="menu-link__meta"><span data-i18n="alley.nueva-rosal.name">Callejón Nueva Rosal</span></span></span><span class="chev chev--right" aria-hidden="true"></span></a></li><li><a class="menu-link" href="lugares/bar-202.html" data-variant data-transition="in"><span class="menu-link__text"><span class="menu-link__name">Bar 202</span><span class="menu-link__meta"><span data-i18n="alley.kulczewski.name">Callejón Kulczewski</span></span></span><span class="chev chev--right" aria-hidden="true"></span></a></li></ul>
+  </div>
+</nav>
+
+<main id="contenido">
+  <section class="hero" id="inicio" aria-labelledby="hero-title" data-flashlight>
+    <h1 class="hero__title" id="hero-title">
+      <span class="visually-hidden" data-i18n="home.title">Callejón Escondido</span>
+      <span class="hero__logo" aria-hidden="true"><svg class="logo-svg" viewBox="0 0 184.33 75.89" width="316" height="130" focusable="false"><path class="logo-l" style="--d:0" d="M15.72,15.24c0-8.09,4.28-14,10.62-14,5.13,0,9.09,3.74,10.45,9.84l-6.1,1.13c-.74-5.09-2.96-8.63-5.48-8.63s-3.97,3.03-3.97,8.05c0,7.46,3.35,13.64,7.89,13.64,2.84,0,4.67-2.37,4.67-7.19l2.96,1.01c-1.21,5.91-4.67,10.15-10.15,10.15C20.23,29.24,15.72,23.52,15.72,15.24Z"/><path class="logo-l" style="--d:1" d="M50.32,25.16c-1.67,2.6-3.57,3.85-5.79,3.85-3.31,0-5.6-2.76-5.6-5.64,0-3.54,3.38-5.17,9.8-7.04l-.12-.85c-.35-2.45-1.79-3.43-3.5-3.43-1.82,0-3.89,1.13-5.4,2.03l-.62-1.6c2.72-2.1,6.06-3.85,9.06-3.85s5.56,1.75,6.14,5.68l1.44,8.79c.35,2.17.81,3.96,1.4,5.52h-5.91C50.91,27.72,50.67,26.87,50.32,25.16ZM46.78,25.35c1.09,0,2.3-1.01,3-2.53l-.7-4.31c-3.35.43-4.98,1.36-4.98,3.34C44.1,23.56,45.35,25.35,46.78,25.35Z"/><path class="logo-l" style="--d:2" d="M59.77,21.23v-12.29c0-4.47-.08-6.92-.2-7.35l5.95-1.05v20.69c0,4.47,0,6.92.12,7.39h-5.99C59.73,28.15,59.77,25.7,59.77,21.23Z"/><path class="logo-l" style="--d:3" d="M70.11,21.23v-12.29c0-4.47-.08-6.92-.19-7.35l5.94-1.05v20.69c0,4.47,0,6.92.12,7.39h-5.99C70.07,28.15,70.11,25.7,70.11,21.23Z"/><path class="logo-l" style="--d:4" d="M79.32,18.86c0-5.99,3.93-10.34,9.02-10.34,4.4,0,7.63,3.18,8.6,8.08l-11.74,3.62c1.01,2.84,3.11,4.63,5.83,4.63,1.94,0,3.77-.94,5.17-2.45l.66,1.51c-1.24,2.34-3.93,5.21-8.24,5.21C83.37,29.12,79.32,24.92,79.32,18.86ZM84.69,18.27l6.38-2.06c-.51-2.91-1.83-5.48-3.74-5.48-1.63,0-2.83,1.79-2.83,5.21C84.5,16.76,84.57,17.54,84.69,18.27Z"/><path class="logo-l" style="--d:5" d="M100.28,28.73v-11.58c0-4.47-.08-6.92-.19-7.35l5.94-1.09v18.24c0,4.62-1.43,6.29-8.2,9.06l-.86-1.33C99.85,32.51,100.28,31.73,100.28,28.73ZM103.16,0l3.92,3.69-3.92,3.58-3.93-3.58L103.16,0Z"/><path class="logo-l" style="--d:6" d="M108.08,23.87c0-1.78,1.22-4.8,1.22-4.8,0,0,2.67-7.96,12.96-7.04,10.29.91,12.42,10.98,12.42,10.98l.22.86-2.33,1.23-.35-1.23c-.5-1.96-1.54-3.64-1.54-3.64,0,0-1.6-2.91-5.69-3.51-4.09-.6-7.18.46-8.22.87-1.05.41-2.6,1.41-3.8,2.76-1.19,1.34-1.74,2.55-2.06,3.52-.11.3-.34,1.23-.34,1.23L108.08,23.87Z"/><path class="logo-l" style="--d:7" d="M115.79,19.8c0-3.36,2.21-5.82,5.66-5.82s5.75,2.52,5.75,5.89-2.19,5.82-5.64,5.82S115.79,23.17,115.79,19.8ZM122.28,24.27c.73,0,1.19-.89,1.19-2.32,0-2.58-1.26-6.55-2.74-6.55-.76,0-1.19.89-1.19,2.32C119.54,20.3,120.8,24.27,122.28,24.27Z"/><path class="logo-l" style="--d:8" d="M123.82 0.8 L130.8 0.8 L123.77 8.32 L120.42 8.32 L123.82 0.8Z"/><path class="logo-l" style="--d:9" d="M148.04,21.31l-.78-6.26c-.23-1.87-.97-2.65-1.95-2.65-.89,0-1.78.7-3.14,2.49v6.34c0,4.47.07,6.92.11,7.39h-5.99c.08-.47.12-2.92.12-7.39v-5.72c0-2.1-.16-4.04-.5-5.71l5.67-1.09c.16,1.17.31,2.41.39,3.65,2.22-2.72,4.12-3.73,6.18-3.73,2.61,0,4.47,1.63,4.9,5.33l1.87,14.66h-6.22C148.74,28.03,148.54,25.74,148.04,21.31Z"/><path class="logo-l" style="--d:10" d="M.16,67.03v-10.23c0-5.01-.08-7.77-.16-8.24h16.17l.86,2.92c-3.81-.31-7.39-.51-11-.59v7.66l8.55-.27-.66,2.92c-2.49-.24-5.41-.31-7.89-.35v12.09c3.61-.08,7.7-.27,11.23-.55.04.16.08.39.08.63,0,.7-.27,1.51-1.01,2.25H0C.08,74.8.16,72.04.16,67.03Z"/><path class="logo-l" style="--d:11" d="M18.16,72.86l3.81-4.55c1.55,2.96,3.61,5.37,5.71,5.37,1.17,0,2.14-.74,2.14-2.06,0-4.2-10.46-4.01-10.46-10.7,0-3.5,3.03-5.87,7.82-5.87,3.3,0,5.91,1.17,7.62,2.22l-3.46,4.08c-1.17-2.02-2.84-4.12-4.86-4.12-1.21,0-2.03.7-2.03,1.79,0,4,10.5,3.61,10.5,10.42,0,4-3.57,6.45-8.01,6.45C23.95,75.89,20.99,74.73,18.16,72.86Z"/><path class="logo-l" style="--d:12" d="M37.24,65.55c0-5.68,3.74-10.34,8.99-10.34,3.57,0,6.53,2.06,7.97,6.73l-5.45,1.16c-.58-3.11-1.82-5.71-3.57-5.71-1.6,0-2.73,2.02-2.73,5.09,0,4.67,2.34,8.94,6.19,8.94,1.9,0,3.54-1.01,4.66-2.72l.86,1.44c-1.05,2.64-3.66,5.64-7.89,5.64C41.21,75.78,37.24,71.5,37.24,65.55Z"/><path class="logo-l" style="--d:13" d="M55.76,70.62c0-1.77,1.22-4.8,1.22-4.8,0,0,2.67-7.95,12.96-7.04,10.29.91,12.42,10.98,12.42,10.98l.22.86-2.33,1.23-.35-1.23c-.5-1.96-1.54-3.64-1.54-3.64,0,0-1.61-2.91-5.69-3.5-4.09-.6-7.18.46-8.22.87-1.05.41-2.6,1.41-3.8,2.75s-1.74,2.56-2.07,3.52c-.1.31-.33,1.23-.33,1.23L55.76,70.62Z"/><path class="logo-l" style="--d:14" d="M63.46,66.56c0-3.37,2.22-5.82,5.67-5.82s5.75,2.52,5.75,5.88-2.19,5.82-5.64,5.82S63.46,69.92,63.46,66.56ZM69.96,71.03c.73,0,1.19-.89,1.19-2.32,0-2.59-1.26-6.56-2.74-6.56-.76,0-1.19.89-1.19,2.32C67.22,67.06,68.48,71.03,69.96,71.03Z"/><path class="logo-l" style="--d:15" d="M96.28,67.96l-.78-6.26c-.23-1.86-.97-2.64-1.94-2.64-.9,0-1.79.7-3.15,2.49v6.33c0,4.48.08,6.92.12,7.39h-5.99c.08-.47.12-2.91.12-7.39v-5.71c0-2.1-.16-4.05-.51-5.72l5.68-1.09c.15,1.17.31,2.42.39,3.66,2.21-2.72,4.12-3.73,6.18-3.73,2.6,0,4.47,1.63,4.9,5.32l1.86,14.66h-6.22C96.98,74.69,96.79,72.39,96.28,67.96Z"/><path class="logo-l" style="--d:16" d="M105.1,66.02c0-7,4.13-10.77,8.75-10.77,1.4,0,2.61.35,3.7.85v-.5c0-4.47-.08-6.92-.2-7.35l5.99-1.05v22.01c0,2.45.19,4.9.51,6.06h-5.76c-.12-1.13-.23-2.14-.27-3.38-1.36,2.33-3.31,3.81-5.79,3.81C108.06,75.7,105.1,72.01,105.1,66.02ZM114.55,71.89c1.17,0,2.3-.97,3-2.65v-10.26c-.82-1.05-1.91-1.59-2.96-1.59-2.18,0-3.77,2.25-3.77,6.76S112.49,71.89,114.55,71.89Z"/><path class="logo-l" style="--d:17" d="M130.8,46.65l3.93,3.7-3.93,3.58-3.92-3.58L130.8,46.65ZM127.93,67.88v-4.08c0-4.47-.08-6.92-.2-7.35l5.95-1.09v12.52c0,4.48,0,6.92.12,7.39h-5.99C127.89,74.8,127.93,72.36,127.93,67.88Z"/><path class="logo-l" style="--d:18" d="M137.18,66.02c0-7,4.12-10.77,8.75-10.77,1.4,0,2.6.35,3.69.85v-.5c0-4.47-.08-6.92-.19-7.35l5.98-1.05v22.01c0,2.45.2,4.9.51,6.06h-5.75c-.12-1.13-.24-2.14-.28-3.38-1.36,2.33-3.3,3.81-5.79,3.81C140.13,75.7,137.18,72.01,137.18,66.02ZM146.63,71.89c1.16,0,2.29-.97,2.99-2.65v-10.26c-.82-1.05-1.9-1.59-2.95-1.59-2.18,0-3.78,2.25-3.78,6.76S144.57,71.89,146.63,71.89Z"/><path class="logo-l" style="--d:19" d="M157.51,70.62c0-1.77,1.21-4.8,1.21-4.8,0,0,2.67-7.95,12.96-7.04,10.3.91,12.43,10.98,12.43,10.98l.22.86-2.34,1.23-.34-1.23c-.51-1.96-1.54-3.64-1.54-3.64,0,0-1.61-2.91-5.7-3.5-4.09-.6-7.17.46-8.22.87-1.04.41-2.6,1.41-3.79,2.75s-1.74,2.56-2.07,3.52c-.1.31-.34,1.23-.34,1.23L157.51,70.62Z"/><path class="logo-l" style="--d:20" d="M165.21,66.56c0-3.37,2.21-5.82,5.66-5.82s5.76,2.52,5.76,5.88-2.2,5.82-5.65,5.82S165.21,69.92,165.21,66.56ZM171.7,71.03c.74,0,1.19-.89,1.19-2.32,0-2.59-1.26-6.56-2.73-6.56-.76,0-1.2.89-1.2,2.32C168.96,67.06,170.22,71.03,171.7,71.03Z"/></svg><span class="hero__beam"></span></span>
+    </h1>
+    <p class="hero__intro" data-i18n="home.intro" data-reveal>Callejón Escondido es un proyecto que te invita a explorar restaurantes, cafeterías y bares que se encuentran en callejones dentro del sector del barrio Bellas Artes, ampliando el conocimiento espacial del sector y descomprimiendo los lugares más populares del barrio. Una serie de señales te guiarán en estos caminos hacia nuevos callejones por explorar, además tienes a tu disposición una descripción de cada lugar al que te puedes dirigir y sus direcciones, esperamos que encuentres lo que buscas aquí.</p>
+  </section>
+
+  <section class="map-section" id="mapa" aria-labelledby="map-title">
+    <h2 class="visually-hidden" data-i18n="home.mapTitle" id="map-title">Mapa Sector</h2>
+    <p class="map-hint" data-i18n="home.mapHint" data-reveal>Toca una lupa para abrir el callejón en Google Maps</p>
+    
+    <figure class="map-card" data-reveal>
+      <div class="map-stage" data-map>
+        <img class="map-stage__base" src="assets/map/mapa-base.webp" width="1420" height="2653" alt="Mapa del barrio Bellas Artes con los cuatro callejones marcados: Ayacucho, Almirante Montt, Nueva Rosal y Arquitecto Kulczewski." data-i18n-attr="alt:home.mapAlt" decoding="async">
+        <img class="map-stage__compass" src="assets/map/rosa-vientos.png" width="378" height="375" alt="" aria-hidden="true">
+        <svg class="map-stage__callouts" viewBox="0 0 355 690" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <polygon class="callout callout--1" points="209.2,111.2 86.2,133.1 113.0,31.4"/><polygon class="callout callout--2" points="226.6,198.8 124.6,309.3 76.8,212.2"/><polygon class="callout callout--3" points="129.2,398.4 245.8,327.5 261.3,433.1"/><polygon class="callout callout--4" points="127.6,557.8 261.1,539.5 232.7,642.2"/>
+          <g class="street-labels"><text x="184" y="106" transform="rotate(-3 184 106)" text-anchor="middle">Ayacucho</text><text x="180" y="193" transform="rotate(-3 180 193)" text-anchor="middle">Almirante Montt</text><text x="190" y="233" transform="rotate(-3 190 233)" text-anchor="middle">Mosqueto</text><text x="100" y="409" transform="rotate(-22 100 409)" text-anchor="middle">Nueva Rosal</text><text x="78" y="601" transform="rotate(53 78 601)" text-anchor="middle">Av. Libertador Bernardo O’Higgins</text></g>
+          <g class="spot-dot spot-dot--1" transform="translate(209.2 111.2)"><circle class="spot-dot__ring" r="6"/><circle class="spot-dot__core" r="2.6"/></g><g class="spot-dot spot-dot--2" transform="translate(226.6 198.8)"><circle class="spot-dot__ring" r="6"/><circle class="spot-dot__core" r="2.6"/></g><g class="spot-dot spot-dot--3" transform="translate(129.2 398.4)"><circle class="spot-dot__ring" r="6"/><circle class="spot-dot__core" r="2.6"/></g><g class="spot-dot spot-dot--4" transform="translate(127.6 557.8)"><circle class="spot-dot__ring" r="6"/><circle class="spot-dot__core" r="2.6"/></g>
+        </svg>
+        <ul class="map-stage__pois" aria-label="Lugares de referencia" data-i18n-attr="aria-label:legend.ref">
+          <li class="poi poi--ref poi--left" style="--x:96.705%;--y:35.406%"><img src="assets/icons/marcador-referencia.svg" alt="" width="14" height="14"><span>MAC</span></li><li class="poi poi--ref poi--left" style="--x:94.146%;--y:41.571%"><img src="assets/icons/marcador-referencia.svg" alt="" width="14" height="14"><span>MNBA</span></li><li class="poi poi--ref-lg poi--below" style="--x:80.110%;--y:69.203%"><img src="assets/icons/marcador-referencia-grande.svg" alt="" width="14" height="14"><span>Parque Forestal</span></li><li class="poi poi--ref-lg poi--right" style="--x:2.850%;--y:50.014%"><img src="assets/icons/marcador-referencia-grande.svg" alt="" width="14" height="14"><span>Cerro Santa Lucía</span></li><li class="poi poi--ref poi--left" style="--x:47.135%;--y:67.453%"><img src="assets/icons/marcador-referencia.svg" alt="" width="14" height="14"><span>MAVIC</span></li><li class="poi poi--ref poi--left" style="--x:13.898%;--y:74.998%"><img src="assets/icons/marcador-referencia.svg" alt="" width="14" height="14"><span>GAM</span></li><li class="poi poi--metro" style="--x:69.169%;--y:36.234%"><img src="assets/icons/metro-bellas-artes.svg" alt="" width="13" height="18"><span class="visually-hidden"><span data-i18n="legend.metroBA">Metro Bellas Artes</span></span></li><li class="poi poi--metro" style="--x:2.254%;--y:71.837%"><img src="assets/icons/metro-linea-1.svg" alt="" width="13" height="18"><span class="visually-hidden"><span data-i18n="legend.metroL1">Metro Línea 1</span></span></li>
+        </ul>
+        <ol class="map-stage__lenses" aria-label="Callejones" data-i18n-attr="aria-label:home.legendAlleys">
+        <li class="lens" style="--x:4.507%;--y:2.319%;--n:1">
+          <a class="lens__link" href="https://www.google.com/maps/search/?api=1&query=Ayacucho%20473%2C%20Santiago%2C%20Chile" target="_blank" rel="noopener" data-variant data-maps>
+            <img class="lens__img" src="assets/map/lente-ayacucho.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+            <span class="visually-hidden"><span data-i18n="alley.ayacucho.legend">Callejón Ayacucho</span> — Ayacucho 473, Santiago. <span data-i18n="home.openMaps">Abrir en Google Maps</span> <span data-i18n="place.newTab">(se abre en una pestaña nueva)</span></span>
+            <span class="lens__tip" aria-hidden="true"><span data-i18n="home.openMaps">Abrir en Google Maps</span><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </a>
+        </li>
+        <li class="lens" style="--x:6.197%;--y:30.435%;--n:2">
+          <a class="lens__link" href="https://www.google.com/maps/search/?api=1&query=Almte.%20Montt%20465%2C%20Santiago%2C%20Chile" target="_blank" rel="noopener" data-variant data-maps>
+            <img class="lens__img" src="assets/map/lente-almirante-montt.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+            <span class="visually-hidden"><span data-i18n="alley.almirante-montt.legend">Callejón Almirante Montt</span> — Almte. Montt 465, Santiago. <span data-i18n="home.openMaps">Abrir en Google Maps</span> <span data-i18n="place.newTab">(se abre en una pestaña nueva)</span></span>
+            <span class="lens__tip" aria-hidden="true"><span data-i18n="home.openMaps">Abrir en Google Maps</span><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </a>
+        </li>
+        <li class="lens" style="--x:60.845%;--y:45.942%;--n:3">
+          <a class="lens__link" href="https://www.google.com/maps/search/?api=1&query=Nueva%20Rosal%20346%2C%20Santiago%2C%20Chile" target="_blank" rel="noopener" data-variant data-maps>
+            <img class="lens__img" src="assets/map/lente-nueva-rosal.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+            <span class="visually-hidden"><span data-i18n="alley.nueva-rosal.legend">Callejón Nueva Rosal</span> — Nueva Rosal 346, Santiago. <span data-i18n="home.openMaps">Abrir en Google Maps</span> <span data-i18n="place.newTab">(se abre en una pestaña nueva)</span></span>
+            <span class="lens__tip" aria-hidden="true"><span data-i18n="home.openMaps">Abrir en Google Maps</span><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </a>
+        </li>
+        <li class="lens" style="--x:58.873%;--y:77.826%;--n:4">
+          <a class="lens__link" href="https://www.google.com/maps/search/?api=1&query=Estados%20Unidos%20202%2C%20Santiago%2C%20Chile" target="_blank" rel="noopener" data-variant data-maps>
+            <img class="lens__img" src="assets/map/lente-kulczewski.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+            <span class="visually-hidden"><span data-i18n="alley.kulczewski.legend">Callejón Arquitecto Kulczewski</span> — Estados Unidos 202, Santiago. <span data-i18n="home.openMaps">Abrir en Google Maps</span> <span data-i18n="place.newTab">(se abre en una pestaña nueva)</span></span>
+            <span class="lens__tip" aria-hidden="true"><span data-i18n="home.openMaps">Abrir en Google Maps</span><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </a>
+        </li>
+        </ol>
+      </div>
+      <figcaption class="map-legend">
+        <div class="legend legend--alleys">
+          <h3 class="visually-hidden" data-i18n="home.legendAlleys">Callejones</h3>
+          <ol>
+            <li><a class="legend__alley" href="https://www.google.com/maps/search/?api=1&query=Ayacucho%20473%2C%20Santiago%2C%20Chile" target="_blank" rel="noopener" data-variant data-maps data-lens="1"><span class="legend__num" aria-hidden="true">1</span><span data-i18n="alley.ayacucho.legend">Callejón Ayacucho</span><span class="visually-hidden"> <span data-i18n="place.newTab">(se abre en una pestaña nueva)</span></span></a></li>
+            <li><a class="legend__alley" href="https://www.google.com/maps/search/?api=1&query=Almte.%20Montt%20465%2C%20Santiago%2C%20Chile" target="_blank" rel="noopener" data-variant data-maps data-lens="2"><span class="legend__num" aria-hidden="true">2</span><span data-i18n="alley.almirante-montt.legend">Callejón Almirante Montt</span><span class="visually-hidden"> <span data-i18n="place.newTab">(se abre en una pestaña nueva)</span></span></a></li>
+            <li><a class="legend__alley" href="https://www.google.com/maps/search/?api=1&query=Nueva%20Rosal%20346%2C%20Santiago%2C%20Chile" target="_blank" rel="noopener" data-variant data-maps data-lens="3"><span class="legend__num" aria-hidden="true">3</span><span data-i18n="alley.nueva-rosal.legend">Callejón Nueva Rosal</span><span class="visually-hidden"> <span data-i18n="place.newTab">(se abre en una pestaña nueva)</span></span></a></li>
+            <li><a class="legend__alley" href="https://www.google.com/maps/search/?api=1&query=Estados%20Unidos%20202%2C%20Santiago%2C%20Chile" target="_blank" rel="noopener" data-variant data-maps data-lens="4"><span class="legend__num" aria-hidden="true">4</span><span data-i18n="alley.kulczewski.legend">Callejón Arquitecto Kulczewski</span><span class="visually-hidden"> <span data-i18n="place.newTab">(se abre en una pestaña nueva)</span></span></a></li>
+          </ol>
+        </div>
+        <div class="legend legend--symbols">
+          <h3 class="visually-hidden" data-i18n="home.legendSymbols">Simbología</h3>
+          <ul>
+            <li><img src="assets/icons/metro-bellas-artes.svg" alt="" width="11" height="15"><span data-i18n="legend.metroBA">Metro Bellas Artes</span></li>
+            <li><img src="assets/icons/metro-linea-1.svg" alt="" width="11" height="15"><span data-i18n="legend.metroL1">Metro Línea 1</span></li>
+            <li><img src="assets/icons/marcador-referencia.svg" alt="" width="13" height="13"><span data-i18n="legend.ref">Lugares de referencia</span></li>
+            <li><span class="legend__line legend__line--fairs" aria-hidden="true"></span><span data-i18n="legend.fairs">Ferias</span></li>
+            <li><span class="legend__line legend__line--hotels" aria-hidden="true"></span><span data-i18n="legend.hotels">Hoteles</span></li>
+            <li><span class="legend__line legend__line--rest" aria-hidden="true"></span><span data-i18n="legend.restaurants">Restaurantes</span></li>
+          </ul>
+        </div>
+      </figcaption>
+    </figure>
+    <a class="btn-pill btn-pill--cream btn-download" href="assets/docs/mapa-bellas-artes-senal-1.pdf" download="Mapa Bellas Artes - Callejon Escondido.pdf" type="application/pdf" data-variant data-download>
+      <span class="btn-pill__label" data-i18n="home.download">Descargar Mapa</span><span class="btn-pill__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+    </a>
+  </section>
+
+  <section class="places" id="lugares" aria-labelledby="places-title">
+    <h2 class="visually-hidden" data-i18n="home.placesTitle" id="places-title">Callejones por descubrir</h2>
+    <ul class="alley-list">
+      <li class="alley-card" data-card style="--i:0">
+        <div class="alley-card__media">
+          <img src="assets/img/callejon-ayacucho-sm.webp" width="394" height="700" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="alley-card__body">
+          <p class="alley-card__addr">Ayacucho 473, Santiago</p>
+          <h3 class="alley-card__title" data-i18n="alley.ayacucho.name" id="alley-ayacucho">Callejón Ayacucho</h3>
+          <p class="alley-card__desc" data-i18n="alley.ayacucho.desc">Cuenta con una cafetería y pastelería con un ambiente tranquilo en su interior. Por ahora se encuentra con renovaciones a su alrededor y en un futuro contará con un edificio residencial.</p>
+          <button type="button" class="btn-mini alley-card__btn" data-variant data-dialog="preview-1" aria-haspopup="dialog" aria-describedby="alley-ayacucho">
+            <span class="btn-mini__label" data-i18n="home.seePlaces">Ver locales</span><span class="btn-mini__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </button>
+        </div>
+      </li>
+      <li class="alley-card" data-card style="--i:1">
+        <div class="alley-card__media">
+          <img src="assets/img/callejon-almirante-montt-sm.webp" width="394" height="700" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="alley-card__body">
+          <p class="alley-card__addr">Almte. Montt 465, Santiago</p>
+          <h3 class="alley-card__title" data-i18n="alley.almirante-montt.name" id="alley-almirante-montt">Callejón Almirante Montt</h3>
+          <p class="alley-card__desc" data-i18n="alley.almirante-montt.desc">Con acceso enrejado pero que permite el acceso a su único bar que se complementa con un alojamiento familiar, es un lugar seguro y silencioso con una estética simple y acogedora.</p>
+          <button type="button" class="btn-mini alley-card__btn" data-variant data-dialog="preview-2" aria-haspopup="dialog" aria-describedby="alley-almirante-montt">
+            <span class="btn-mini__label" data-i18n="home.seePlaces">Ver locales</span><span class="btn-mini__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </button>
+        </div>
+      </li>
+      <li class="alley-card" data-card style="--i:2">
+        <div class="alley-card__media">
+          <img src="assets/img/callejon-nueva-rosal-sm.webp" width="394" height="700" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="alley-card__body">
+          <p class="alley-card__addr">Nueva Rosal 346, Santiago</p>
+          <h3 class="alley-card__title" data-i18n="alley.nueva-rosal.name" id="alley-nueva-rosal">Callejón Nueva Rosal</h3>
+          <p class="alley-card__desc" data-i18n="alley.nueva-rosal.desc">Tranquilo, residencial, con fachadas ornamentales en sus entradas y con formas variadas en sus ventanas y vitrales; no te pierdas de mirar hacia arriba mientras te diriges a los bares y cafetería al final del callejón.</p>
+          <button type="button" class="btn-mini alley-card__btn" data-variant data-dialog="preview-3" aria-haspopup="dialog" aria-describedby="alley-nueva-rosal">
+            <span class="btn-mini__label" data-i18n="home.seePlaces">Ver locales</span><span class="btn-mini__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </button>
+        </div>
+      </li>
+      <li class="alley-card" data-card style="--i:3">
+        <div class="alley-card__media">
+          <img src="assets/img/callejon-kulczewski-sm.webp" width="394" height="700" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="alley-card__body">
+          <p class="alley-card__addr">Estados Unidos 202, Santiago</p>
+          <h3 class="alley-card__title" data-i18n="alley.kulczewski.name" id="alley-kulczewski">Callejón Kulczewski</h3>
+          <p class="alley-card__desc" data-i18n="alley.kulczewski.desc">Con una importancia cultural a nivel arquitectónico, en el que podrás tener un momento ameno frente a la casa taller del Arquitecto Luciano Kulczewski, reconocido por su arquitectura con aires fantasiosos.</p>
+          <button type="button" class="btn-mini alley-card__btn" data-variant data-dialog="preview-4" aria-haspopup="dialog" aria-describedby="alley-kulczewski">
+            <span class="btn-mini__label" data-i18n="home.seePlaces">Ver locales</span><span class="btn-mini__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </button>
+        </div>
+      </li>
+    </ul>
+    <div class="share-cta" data-reveal>
+      <button type="button" class="btn-pill btn-pill--green btn-share" data-open-form data-variant aria-haspopup="dialog">
+        <span class="btn-pill__label" data-i18n="home.share">Cuéntanos tu experiencia</span><span class="btn-pill__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+      </button>
+    </div>
+  </section>
+</main>
+
+<footer class="home-footer">
+  <div class="footer-langs"><nav class="lang-switch" aria-label="Idioma" data-i18n-attr="aria-label:nav.lang"><ul><li><button type="button" class="lang-switch__btn" data-lang="es" lang="es">ES</button></li><li><button type="button" class="lang-switch__btn" data-lang="en" lang="en">EN</button></li><li><button type="button" class="lang-switch__btn" data-lang="pt" lang="pt">PT</button></li><li><button type="button" class="lang-switch__btn" data-lang="fr" lang="fr">FR</button></li></ul></nav></div>
+</footer>
+<div class="credits-bar">
+  <p><span data-i18n="footer.credits">Desarrollado por Camila Canales - Isidora González - Emiliana Salinas - Ariel Orozco</span><br>2026<br><span data-i18n="footer.workshop">Taller de Señalización Urbana</span><br>Universidad Diego Portales</p>
+</div>
+
+
+<dialog class="preview" id="preview-1" aria-labelledby="preview-1-title">
+  <div class="preview__inner">
+    <h2 class="visually-hidden" id="preview-1-title"><span data-i18n="preview.places">Locales en el</span> <span data-i18n="alley.ayacucho.name">Callejón Ayacucho</span></h2>
+    <button type="button" class="btn-close preview__close" data-close aria-label="Cerrar" data-i18n-attr="aria-label:preview.close"><span aria-hidden="true">×</span></button>
+    <ul class="preview__list">
+      <li class="spot">
+        <div class="spot__media"><img src="assets/img/espresshood-sm.webp" alt="" width="244" height="386" loading="lazy" decoding="async"></div>
+        <div class="spot__body">
+          <p class="spot__addr">Ayacucho 473, Santiago</p>
+          <h3 class="spot__name">EspressHood!</h3>
+          <p class="spot__desc" data-i18n="place.espresshood.short">Cafetería y pastelería de autor. Tranquila y moderna una estética urbana.</p>
+          <div class="spot__pictos"><img src="assets/icons/picto-cafeteria.svg" width="27" height="23" alt="Cafetería y pastelería" data-i18n-attr="alt:picto.cafe"></div>
+          <a class="btn-mini" href="lugares/espresshood.html" data-variant data-transition="in">
+            <span class="btn-mini__label" data-i18n="preview.visit">Ver sitio</span><span class="btn-mini__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</dialog>
+<dialog class="preview" id="preview-2" aria-labelledby="preview-2-title">
+  <div class="preview__inner">
+    <h2 class="visually-hidden" id="preview-2-title"><span data-i18n="preview.places">Locales en el</span> <span data-i18n="alley.almirante-montt.name">Callejón Almirante Montt</span></h2>
+    <button type="button" class="btn-close preview__close" data-close aria-label="Cerrar" data-i18n-attr="aria-label:preview.close"><span aria-hidden="true">×</span></button>
+    <ul class="preview__list">
+      <li class="spot">
+        <div class="spot__media"><img src="assets/img/jacaranda-sm.webp" alt="" width="244" height="386" loading="lazy" decoding="async"></div>
+        <div class="spot__body">
+          <p class="spot__addr">Almte. Montt 465, Santiago</p>
+          <h3 class="spot__name">Bar Jacarandá</h3>
+          <p class="spot__desc" data-i18n="place.jacaranda.short">Tragos y comida tradicional chilena con un ambiente histórico.</p>
+          <div class="spot__pictos"><img src="assets/icons/picto-coctel.svg" width="15" height="23" alt="Bar y coctelería" data-i18n-attr="alt:picto.bar"></div>
+          <a class="btn-mini" href="lugares/jacaranda.html" data-variant data-transition="in">
+            <span class="btn-mini__label" data-i18n="preview.visit">Ver sitio</span><span class="btn-mini__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</dialog>
+<dialog class="preview" id="preview-3" aria-labelledby="preview-3-title">
+  <div class="preview__inner">
+    <h2 class="visually-hidden" id="preview-3-title"><span data-i18n="preview.places">Locales en el</span> <span data-i18n="alley.nueva-rosal.name">Callejón Nueva Rosal</span></h2>
+    <button type="button" class="btn-close preview__close" data-close aria-label="Cerrar" data-i18n-attr="aria-label:preview.close"><span aria-hidden="true">×</span></button>
+    <ul class="preview__list">
+      <li class="spot">
+        <div class="spot__media"><img src="assets/img/bar-secreto-sm.webp" alt="" width="244" height="386" loading="lazy" decoding="async"></div>
+        <div class="spot__body">
+          <p class="spot__addr">Nueva Rosal 346, Santiago</p>
+          <h3 class="spot__name">Bar secreto</h3>
+          <p class="spot__desc" data-i18n="place.bar-secreto.short">Tragos y ambiente nocturno íntimo.</p>
+          <div class="spot__pictos"><img src="assets/icons/picto-coctel.svg" width="15" height="23" alt="Bar y coctelería" data-i18n-attr="alt:picto.bar"></div>
+          <a class="btn-mini" href="lugares/bar-secreto.html" data-variant data-transition="in">
+            <span class="btn-mini__label" data-i18n="preview.visit">Ver sitio</span><span class="btn-mini__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </a>
+        </div>
+      </li>
+      <li class="spot">
+        <div class="spot__media"><img src="assets/img/sirenas-sm.webp" alt="" width="244" height="386" loading="lazy" decoding="async"></div>
+        <div class="spot__body">
+          <p class="spot__addr">Nueva Rosal 346, Santiago</p>
+          <h3 class="spot__name">Sirenas Bar</h3>
+          <p class="spot__desc" data-i18n="place.sirenas.short">Coctelería, música y un ambiente diverso.</p>
+          <div class="spot__pictos"><img src="assets/icons/picto-coctel.svg" width="15" height="23" alt="Bar y coctelería" data-i18n-attr="alt:picto.bar"></div>
+          <a class="btn-mini" href="lugares/sirenas.html" data-variant data-transition="in">
+            <span class="btn-mini__label" data-i18n="preview.visit">Ver sitio</span><span class="btn-mini__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </a>
+        </div>
+      </li>
+      <li class="spot">
+        <div class="spot__media"><img src="assets/img/cafe-escondido-sm.webp" alt="" width="244" height="386" loading="lazy" decoding="async"></div>
+        <div class="spot__body">
+          <p class="spot__addr">Nueva Rosal 346, Santiago</p>
+          <h3 class="spot__name">Café Escondido</h3>
+          <p class="spot__desc" data-i18n="place.cafe-escondido.short">Café y pasteles para disfrutar en un rincón tranquilo.</p>
+          <div class="spot__pictos"><img src="assets/icons/picto-cafeteria.svg" width="27" height="23" alt="Cafetería y pastelería" data-i18n-attr="alt:picto.cafe"><img src="assets/icons/picto-coctel.svg" width="15" height="23" alt="Bar y coctelería" data-i18n-attr="alt:picto.bar"></div>
+          <a class="btn-mini" href="lugares/cafe-escondido.html" data-variant data-transition="in">
+            <span class="btn-mini__label" data-i18n="preview.visit">Ver sitio</span><span class="btn-mini__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</dialog>
+<dialog class="preview" id="preview-4" aria-labelledby="preview-4-title">
+  <div class="preview__inner">
+    <h2 class="visually-hidden" id="preview-4-title"><span data-i18n="preview.places">Locales en el</span> <span data-i18n="alley.kulczewski.name">Callejón Kulczewski</span></h2>
+    <button type="button" class="btn-close preview__close" data-close aria-label="Cerrar" data-i18n-attr="aria-label:preview.close"><span aria-hidden="true">×</span></button>
+    <ul class="preview__list">
+      <li class="spot">
+        <div class="spot__media"><img src="assets/img/bar-202-sm.webp" alt="" width="244" height="386" loading="lazy" decoding="async"></div>
+        <div class="spot__body">
+          <p class="spot__addr">Estados Unidos 202, Santiago</p>
+          <h3 class="spot__name">Bar 202</h3>
+          <p class="spot__desc" data-i18n="place.bar-202.short">Cócteles en un ambiente tranquilo y al aire libre.</p>
+          <div class="spot__pictos"><img src="assets/icons/picto-coctel.svg" width="15" height="23" alt="Bar y coctelería" data-i18n-attr="alt:picto.bar"></div>
+          <a class="btn-mini" href="lugares/bar-202.html" data-variant data-transition="in">
+            <span class="btn-mini__label" data-i18n="preview.visit">Ver sitio</span><span class="btn-mini__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="dlg-form" aria-labelledby="form-title">
+  <div class="sheet__panel sheet__panel--form" data-panel="form">
+    <header class="sheet__head">
+      <div class="sheet__bar">
+        <p class="sheet__kicker" data-i18n="form.kicker">CALLEJÓN ESCONDIDO · COMUNIDAD</p>
+        <button type="button" class="btn-close" data-close aria-label="Cerrar" data-i18n-attr="aria-label:preview.close"><span aria-hidden="true">×</span></button>
+      </div>
+      <h2 class="sheet__title" data-i18n="form.title" id="form-title">Cuéntanos tu experiencia</h2>
+      <p class="sheet__lead" data-i18n="form.lead">Tu recorrido puede inspirar el de alguien más. Comparte lo que descubriste.</p>
+    </header>
+    <form class="share-form" id="share-form" novalidate>
+      <div class="share-form__scroll">
+        <fieldset class="form-group">
+          <legend class="form-group__title"><span class="form-group__num">01</span> <span data-i18n="form.s1">Tu visita</span></legend>
+          <p class="form-note" data-i18n="form.required">Los campos con * son obligatorios.</p>
+          <div class="field">
+            <label for="f-lugar" data-i18n="form.place">¿Qué callejón o lugar visitaste? *</label>
+            <input class="input input--pill" id="f-lugar" name="lugar" type="text" required maxlength="140" autocomplete="off" placeholder="Nombre del callejón, café, bar u otro lugar" data-i18n-attr="placeholder:form.placePh">
+          </div>
+          <div class="field">
+            <label for="f-experiencia" data-i18n="form.exp">¿Cómo fue tu experiencia? *</label>
+            <textarea class="input input--pill-lg" id="f-experiencia" name="experiencia" required maxlength="2000" rows="4" placeholder="¿Qué te sorprendió? ¿Qué recomendarías a quien vaya por primera vez?" data-i18n-attr="placeholder:form.expPh"></textarea>
+          </div>
+          <div class="field">
+            <label for="f-nombre" data-i18n="form.name">Tu nombre o apodo · opcional</label>
+            <input class="input input--pill" id="f-nombre" name="nombre" type="text" maxlength="80" autocomplete="nickname" placeholder="Si lo dejas vacío, compartirás como anónimo" data-i18n-attr="placeholder:form.namePh">
+          </div>
+        </fieldset>
+        <fieldset class="form-group">
+          <legend class="form-group__title"><span class="form-group__num">02</span> <span data-i18n="form.s2">Otro rincón por descubrir</span></legend>
+          <p class="form-note" data-i18n="form.s2Lead">Opcional · ¿Conoces un lugar poco visible que más personas deberían conocer? ¡¡Cuéntanos!!</p>
+          <div class="field">
+            <label for="f-otro-nombre" data-i18n="form.oName">Nombre del lugar</label>
+            <input class="input" id="f-otro-nombre" name="otro_lugar" type="text" maxlength="140" autocomplete="off" placeholder="¿Cómo se llama ese rincón?" data-i18n-attr="placeholder:form.oNamePh">
+          </div>
+          <div class="field">
+            <label for="f-otro-donde" data-i18n="form.oWhere">¿Dónde está?</label>
+            <input class="input" id="f-otro-donde" name="otro_donde" type="text" maxlength="200" autocomplete="off" placeholder="Dirección, barrio o referencia para llegar" data-i18n-attr="placeholder:form.oWherePh">
+          </div>
+          <div class="field">
+            <label for="f-otro-porque" data-i18n="form.oWhy">¿Por qué vale la pena ir?</label>
+            <textarea class="input input--lg" id="f-otro-porque" name="otro_porque" maxlength="1500" rows="4" placeholder="Cuéntanos qué lo hace especial. Puedes sumar horarios, acceso o un consejo para visitarlo." data-i18n-attr="placeholder:form.oWhyPh"></textarea>
+          </div>
+        </fieldset>
+        <aside class="care-note">
+          <p class="care-note__title" data-i18n="form.careTitle">Descubrir también es cuidar</p>
+          <p data-i18n="form.careText">Recomienda lugares de acceso público y respeta a quienes viven o trabajan allí. Evita compartir datos personales.</p>
+        </aside>
+        <div class="hp" aria-hidden="true"><label>Web <input type="text" name="sitio_web" tabindex="-1" autocomplete="off"></label></div>
+      </div>
+      <footer class="share-form__foot">
+        <p class="form-consent" data-i18n="form.consent">Al enviar, autorizas que compartamos tu relato con tu nombre o apodo. Revisaremos los aportes antes de publicarlos.</p>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <div class="share-form__actions">
+          <button type="submit" class="btn-pill btn-pill--green" data-variant>
+            <span class="btn-pill__label" data-i18n="form.send">Enviar mi relato</span><span class="btn-pill__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+          </button>
+        </div>
+      </footer>
+    </form>
+  </div>
+  <div class="sheet__panel sheet__panel--thanks" data-panel="thanks" hidden>
+    <div class="sheet__bar">
+      <p class="sheet__kicker" data-i18n="form.kicker">CALLEJÓN ESCONDIDO · COMUNIDAD</p>
+      <button type="button" class="btn-close" data-close aria-label="Cerrar" data-i18n-attr="aria-label:preview.close"><span aria-hidden="true">×</span></button>
+    </div>
+    <p class="tag-pill" data-i18n="thanks.tag">UNA NUEVA HISTORIA PARA EL BARRIO</p>
+    <h2 class="sheet__title sheet__title--thanks" tabindex="-1"><span data-i18n="thanks.title1">¡Gracias por compartir</span><br><span data-i18n="thanks.title2">tu recorrido!</span></h2>
+    <p class="sheet__lead" data-i18n="thanks.text1">Tu mirada ayuda a descubrir esos lugares que suelen pasar desapercibidos.</p>
+    <p class="sheet__small" data-i18n="thanks.text2">Revisaremos tu aporte antes de publicarlo para cuidar este espacio y a su comunidad.</p>
+    <button type="button" class="btn-pill btn-pill--green" data-close data-variant>
+      <span class="btn-pill__label" data-i18n="thanks.continue">Seguir explorando</span><span class="btn-pill__icon"><span class="chev chev--up-right" aria-hidden="true"></span></span>
+    </button>
+  </div>
+</dialog>
+<div class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
